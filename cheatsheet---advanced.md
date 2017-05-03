@@ -1,0 +1,51 @@
+### Color
+
+`,tc` - Toggle color
+
+### Comments
+
+`"` - Comments current line
+
+`4"` - Comments 4 line from current line to below 4 line
+
+### Window
+
+`,s` - Horizontal split window
+
+`,v` - Vertical split window
+
+`Ctrl-w 10 <` - Current window width
+
+`Ctrl-w 10 >` - Current window width
+
+### Ctrl-P
+
+`Ctrl-P` - Find some file in root directory
+
+### Tabs
+
+`,n` - To next tab
+
+`,q` - To previous tab
+
+### Nerdtree
+
+`F3` - Open / close nerdtree
+
+`s` - Open new nerdtree on new split window
+
+`A` - Zoom (maximize/minimize) the NERDTree window
+
+`C` - Change the tree root to the selected dir
+
+`u` - Move the tree root up one directory
+
+`?` - Toggle the display of the quick help
+
+`m` - Display the NERD tree menu
+
+`r` - Recursively refresh the current directory
+
+`p` - Jump to current nodes parent
+
+
