@@ -1,3 +1,7 @@
+### Terminal
+
+`:terminal` - Open terminal
+
 ### Color
 
 `,tc` - Toggle color
