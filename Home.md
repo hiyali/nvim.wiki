@@ -1,3 +1,3 @@
 Welcome to the hiyali/nvim wiki!
 
-[Cheatsheet](https://github.com/hiyali/nvim/wiki/cheatsheet)
+[Cheatsheet - Basic](https://github.com/hiyali/nvim/wiki/cheatsheet---basic)
