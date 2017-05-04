@@ -2,6 +2,10 @@
 
 `:terminal` - Open terminal
 
+### Line Numbers
+
+`,3` - Toggle numbers
+
 ### Color
 
 `,tc` - Toggle color
