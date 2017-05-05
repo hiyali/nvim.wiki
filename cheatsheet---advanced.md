@@ -56,4 +56,15 @@
 
 `p` - Jump to current nodes parent
 
+### Fold
+
+`za` - Toggle fold/unfold under cursor one level
+
+`zR` - Unfold all level
+
+`zM` - Fold all level
+
+`zr` - Unfold under corsor one level
+
+`zm` - Fold under cursor one level
 
