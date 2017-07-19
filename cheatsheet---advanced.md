@@ -68,3 +68,12 @@
 
 `zm` - Fold under cursor one level
 
+### Jobs
+
+`Ctrl-z` - close jobs
+
+`jobs` - Show jobs list (in terminal)
+
+`fg %<job-num>` - Back to job
+
+
